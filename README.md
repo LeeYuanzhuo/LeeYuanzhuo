@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 -->
 # Yuanzhuo Li
 
-Email: 220252221023@ncepu.edu.cn
+Email: 220252221023@ncepu.edu.cn / liyuanzhuo@ncepu.edu.cn
 
 Institution: North China Electric Power University
